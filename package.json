@@ -2,12 +2,24 @@
   "name": "pgats-02-api",
   "version": "1.0.0",
   "description": "API de Transferências e Usuários para estudo de testes e automação.",
-  "main": "server.js",
+  "main": "app.js",
   "scripts": {
+    "test": "mocha 'test/**/*.test.js' --timeout 10000",
     "start": "node server.js"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
   "dependencies": {
-    "express": "^4.18.2",
-    "swagger-ui-express": "^4.6.3"
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "mocha": "^10.8.2",
+    "sinon": "^21.0.0",
+    "supertest": "^7.1.4"
   }
 }

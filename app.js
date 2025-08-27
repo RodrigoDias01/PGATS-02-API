@@ -14,7 +14,7 @@ app.post('/login', userController.login);
 app.get('/users', userController.list);
 
 // Rotas de transferência
-app.post('/transfer', transferController.transfer);
+app.post('/transfers', transferController.transfer);
 app.get('/transfers', transferController.list);
 
 // Swagger
